@@ -3,3 +3,5 @@
 node_modules/
 device-id.txt
 run.log
+index.html
+request_payment.py
