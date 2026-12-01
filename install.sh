@@ -110,6 +110,8 @@ fi
 sudo apt install -y cage chromium libpam-systemd dbus-user-session
 sudo adduser --disabled-password --gecos "" kiosk
 
+sudo apt install -y wlr-randr libinput-tools
+
 
 # --------------------------------------------------
 # 5. Create systemd service
