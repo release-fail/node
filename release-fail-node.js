@@ -6,8 +6,8 @@ import axios from "axios";
 import { WebPubSubClient } from "@azure/web-pubsub-client";
 import { exec } from "node:child_process";
 
-let BACKEND_BASE_URL = "http://127.0.0.1:3000/";
-//let BACKEND_BASE_URL = "https://test.release.fail/";
+//let BACKEND_BASE_URL = "http://127.0.0.1:3000/";
+let BACKEND_BASE_URL = "https://test.release.fail/";
 let TENANT = "localcart.io";
 //let TENANT = "Kreda";
 let DEVICE_KEY = process.env.DEVICE_KEY;
