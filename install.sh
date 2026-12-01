@@ -104,6 +104,14 @@ else
 fi
 
 # --------------------------------------------------
+# 5. Setup kiosk mode
+# --------------------------------------------------
+
+sudo apt install -y cage chromium libpam-systemd dbus-user-session
+sudo adduser --disabled-password --gecos "" kiosk
+
+
+# --------------------------------------------------
 # 5. Create systemd service
 # --------------------------------------------------
 
